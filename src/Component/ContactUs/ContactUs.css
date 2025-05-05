@@ -1,0 +1,13 @@
+/* src/components/MosquitoProtection.css */
+
+.mosquito-section {
+    min-height: 100vh;
+    background: url('/public/assets/Enquiry.jpg') no-repeat center center/cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .form-card input {
+    height: 50px;
+    font-size: 16px;
+  }
+  

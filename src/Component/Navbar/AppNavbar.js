@@ -28,9 +28,9 @@ const AppNavbar = () => {
         <Navbar.Collapse id="main-navbar-nav">
           <Nav className="ms-auto">
             <Nav.Link href="/">Home</Nav.Link>
-            <Nav.Link href="/about">About</Nav.Link>
-            <Nav.Link href="/services">Our Service</Nav.Link>
-            <Nav.Link href="/contact">Contact Us</Nav.Link>
+            <Nav.Link href="/#about">About</Nav.Link>
+            <Nav.Link href="/#products">Our Product</Nav.Link>
+            <Nav.Link href="/#contact">Contact Us</Nav.Link>
             <Nav.Link href="tel:9050416041">
               <FaPhone className="me-1" />+91 9050416041
             </Nav.Link>

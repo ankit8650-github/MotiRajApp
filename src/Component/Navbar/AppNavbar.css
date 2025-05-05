@@ -4,7 +4,6 @@
     transition: background-color 0.3s ease, box-shadow 0.3s ease;
     color: #000;
     font-family: Georgia, serif;
-    font-size: 1.2rem;
   }
   
   /* Scrolled state - light */
@@ -16,7 +15,7 @@
   /* Nav link color */
   .navbar-background .nav-link {
     color: #000;
-    font-size: 1rem;
+    font-size: 1.2rem;
     transition: color 0.3s ease;
   }
   

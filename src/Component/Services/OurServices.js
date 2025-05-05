@@ -39,10 +39,10 @@ const OurServices = () => {
 
   return (
     <>
-    <section id='ourservices' className="services-section">
+    <section id='products' className="services-section">
       <div className="text-center mb-5">
         <p className="subtitle">WHAT WE DO</p>
-        <h2 className="main-title">Our <span>Services</span></h2>
+        <h2 className="main-title">Our <span>Products</span></h2>
       </div>
 
       <div className="services-grid">

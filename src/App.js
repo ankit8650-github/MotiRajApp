@@ -4,12 +4,13 @@ import './App.css';
 // import 'aos/dist/aos.css'; 
 
 
+import AppNavbar from './Component/Navbar/AppNavbar';
 import AboutUs from './Component/AboutUs/AboutUs';
 import OurServices from './Component/Services/OurServices';
 import WhyChooseUs from './Component/WhyChooseUs/WhyChooseUs';
-import AppNavbar from './Component/Navbar/AppNavbar';
 import FloatingButtons from './Component/FloatingButtons/FloatingButtons';
 import Footer from './Component/Footer/Footer';
+import ContactUs from './Component/ContactUs/ContactUs';
 
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
       {/* <HeroSection /> */}
       <AppNavbar />
       <AboutUs />
+      <ContactUs />
       <OurServices />
       <WhyChooseUs />
       <FloatingButtons />

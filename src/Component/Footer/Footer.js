@@ -10,7 +10,7 @@ const Footer = () => {
         <Row className="text-center text-md-start">
           <Col md={4} className="mb-4">
           <div className="footer-logo ">
-          <img src="logo.png" alt="JP Enterprise" />
+          <img src="logo.png" alt="Motiraj Logo" />
         </div>
 
             <p className='footer-column'>
@@ -21,11 +21,12 @@ const Footer = () => {
           <Col md={4} className="mb-4">
             <h5 className="fw-bold">Company</h5>
             <ul className="list-unstyled">
-              <li><a href="#" className="text-dark text-decoration-none">Home</a></li>
-              <li><a href="#" className="text-dark text-decoration-none">About Us</a></li>
-              <li><a href="#" className="text-dark text-decoration-none">Contact Us</a></li>
-              <li><a href="#" className="text-dark text-decoration-none">Our Services</a></li>
-              <li><a href="#" className="text-dark text-decoration-none">We Work With</a></li>
+              <li><a href="/" className="text-dark text-decoration-none">Home</a></li>
+              <li><a href="#about" className="text-dark text-decoration-none">About Us</a></li>
+              <li><a href="/#contact" className="text-dark text-decoration-none">Contact Us</a></li>
+              <li><a href="#products" className="text-dark text-decoration-none">Our Products</a></li>
+              <li><a href="/" className="text-dark text-decoration-none">FAQs Section</a></li>
+              <li><a href="/" className="text-dark text-decoration-none">WhyChooseUs</a></li>
             </ul>
           </Col>
 
@@ -40,7 +41,7 @@ const Footer = () => {
             </p>
           </Col>
         </Row>
-        <p className="text-center">Designed by <a href="#" className="text-primary fw-semibold">@Litost India</a></p>
+        <p className="text-center">Designed by <a href="https://www.litostindia.in/" className="text-primary fw-semibold">@Litost India</a></p>
       </Container>
     </footer>
   );
