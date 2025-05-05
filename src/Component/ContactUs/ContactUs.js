@@ -3,7 +3,7 @@ import './ContactUs.css';
 
 const ContactUs = () => {
   return (
-    <div id='contact' className="mosquito-section d-flex align-items-center text-white">
+    <div id='contact' className="contact-section d-flex align-items-center text-white">
       <div className="container d-flex flex-wrap justify-content-between">
         <div className="content-left col-lg-6 col-md-6 col-12  d-none">
           <h className="fw-bold text-dark"><span className='motirajtext'>Motiraj</span> Power Private Limited</h>
