@@ -30,7 +30,7 @@ const features = [
 
 const WhyChooseUs = () => {
   return (
-    <div className="whychoose-container py-5">
+    <div id="whychooseus" className="whychoose-container py-5">
       <div className="container">
       <h2 className="main-heading">
         Why Choose <span className="motirajtext">Motiraj Power</span> Pvt Ltd?
