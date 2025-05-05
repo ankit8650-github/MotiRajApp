@@ -10,7 +10,7 @@ const faqs = [
       "Motiraj Power Pvt. Ltd. specializes in manufacturing Inverter Batteries, E-Rickshaw Batteries, Automotive Batteries, Inverters, RO Membranes, RO Water Purifiers, and Ceiling Fans.",
   },
   {
-    question: " Are your inverter batteries suitable for home and commercial use??",
+    question: "Are your inverter batteries suitable for home and commercial use?",
     answer:
       "Yes, our inverter batteries are designed for both residential and commercial applications, offering long backup and reliable performance.",
   },
@@ -40,14 +40,27 @@ const FAQSection = () => {
   return (
     <section className="faq-section text-dark py-5" id="faqs">
       <div className="container">
-        <div className="row align-items-center gx-5">
-          {/* Left Image */}
-          <div className="col-lg-6 mb-4 mb-lg-0 ">
-            <img
-              src="/assets/faq-girls.jpg"
-              alt="FAQ illustration"
-              className="img-fluid rounded faq-image"
-            />
+        <div className="row align-items-start gx-5">
+          {/* Left Contact Form */}
+          <div className="col-lg-6 mb-4 mb-lg-0">
+            <div className="form-card bg-white text-dark p-4 rounded shadow">
+              <h5 className="mb-3 fw-semibold">Get In Touch With Us</h5>
+              <form>
+                <input type="text" placeholder="Name" className="form-control mb-3" />
+                <input type="text" placeholder="Mobile No." className="form-control mb-3" />
+                <select className="form-control mb-3" required>
+                  <option value="">Select Product Category</option>
+                  <option value="Automotive Batteries">Automotive Batteries</option>
+                  <option value="Inverters">Inverters</option>
+                  <option value="E-Rickshaw Batteries">E-Rickshaw Batteries</option>
+                  <option value="RO Membrane">RO Membrane</option>
+                  <option value="RO Water Purifier">RO Water Purifier</option>
+                  <option value="Ceiling Fans">Ceiling Fans</option>
+                </select>
+                <textarea placeholder="Message" className="form-control mb-3" rows="4" />
+                <button type="submit" className="btn btn-gold w-100">Submit Now</button>
+              </form>
+            </div>
           </div>
 
           {/* Right FAQ */}
@@ -59,7 +72,7 @@ const FAQSection = () => {
                 <Accordion.Item
                   eventKey={index.toString()}
                   key={index}
-                  data-aos="fade-up" // Adding fade-up animation
+                  data-aos="fade-up"
                 >
                   <Accordion.Header>{faq.question}</Accordion.Header>
                   <Accordion.Body>{faq.answer}</Accordion.Body>
