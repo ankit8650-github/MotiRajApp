@@ -30,7 +30,7 @@ const Footer = () => {
             </ul>
           </Col>
 
-          <Col md={4} className="mb-4">
+          <Col md={4} className="mb-4 footer-contact">
             <h5 className="fw-bold">Quick Contacts</h5>
             <p><FaPhone className="me-2" /> (+91) 9050416041</p>
             <p><FaEnvelope className="me-2" /> motirajpower@gmail.com</p>

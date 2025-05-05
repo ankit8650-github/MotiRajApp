@@ -29,6 +29,11 @@ footer {
   word-wrap: break-word;
 }
 
+.footer-contact{
+  font-size: 1.2rem;
+  font-family: Georgia, serif;
+}
+
 footer h5 {
   font-weight: 600;
   margin-bottom: 1rem;
