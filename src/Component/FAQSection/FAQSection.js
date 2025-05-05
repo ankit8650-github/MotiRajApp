@@ -38,7 +38,7 @@ const faqs = [
 
 const FAQSection = () => {
   return (
-    <section className="faq-section text-dark py-5">
+    <section className="faq-section text-dark py-5" id="faqs">
       <div className="container">
         <div className="row align-items-center gx-5">
           {/* Left Image */}

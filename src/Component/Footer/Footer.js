@@ -25,7 +25,7 @@ const Footer = () => {
               <li><a href="#about" className="text-dark text-decoration-none">About Us</a></li>
               <li><a href="/#contact" className="text-dark text-decoration-none">Contact Us</a></li>
               <li><a href="#products" className="text-dark text-decoration-none">Our Products</a></li>
-              <li><a href="/" className="text-dark text-decoration-none">FAQs Section</a></li>
+              <li><a href="/#faqs" className="text-dark text-decoration-none">FAQs Section</a></li>
               <li><a href="/#whychooseus" className="text-dark text-decoration-none">WhyChooseUs</a></li>
             </ul>
           </Col>
