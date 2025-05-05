@@ -5,7 +5,7 @@ const services = [
   {
     id: 1,
     title: 'Automotive Batteries',
-    image: '/assets/Automotive.png',
+    image: '/assets/Automotive.jpeg',
   },
   {
     id: 2,

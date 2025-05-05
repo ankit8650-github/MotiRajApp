@@ -42,7 +42,7 @@ const FAQSection = () => {
       <div className="container">
         <div className="row align-items-start gx-5">
           {/* Left Contact Form */}
-          <div className="col-lg-6 mb-4 mb-lg-0">
+          <div className="col-lg-6 mb-4 mb-lg-0 contactwidth" >
             <div className="form-card bg-white text-dark p-4 rounded shadow">
               <h5 className="mb-3 fw-semibold">Get In Touch With Us</h5>
               <form>

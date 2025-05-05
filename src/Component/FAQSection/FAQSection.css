@@ -79,6 +79,11 @@
   background-color: #dba520;
 }
 
+.contactwidth{
+  width: 35%;
+  margin: auto;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .faq-section {
