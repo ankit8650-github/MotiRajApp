@@ -2,10 +2,12 @@
 
 .contact-section {
     min-height: 100vh;
-    background: url('/public/assets/Enquiry.jpg') no-repeat center center/cover;
+    padding: 60px 0;
+    background: url('/public/assets/contactus.png') no-repeat center center/cover;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   }
   
+
   .form-card input {
     height: 50px;
     font-size: 16px;
@@ -13,8 +15,9 @@
   
   @media (max-width: 767px) {
     .contact-section {
-      background: url('/public/assets/Enquiry.jpg') no-repeat center center/cover;
-      min-height: 70vh;
+      background: none !important; /* Removes background image */
+      background-color: #fff5ea;   /* Optional fallback background */
+      min-height: auto;            /* Adjust height for mobile */
     }
   
     .form-card input {

@@ -26,18 +26,22 @@ const AppNavbar = () => {
 
         <Navbar.Toggle aria-controls="main-navbar-nav" />
         <Navbar.Collapse id="main-navbar-nav">
-          <Nav className="ms-auto">
-            <Nav.Link href="/">Home</Nav.Link>
-            <Nav.Link href="/#about">About</Nav.Link>
-            <Nav.Link href="/#products">Our Product</Nav.Link>
-            <Nav.Link href="/#contact">Contact Us</Nav.Link>
-            <Nav.Link href="tel:9050416041">
-              <FaPhone className="me-1" />+91 9050416041
-            </Nav.Link>
-            <Nav.Link href="mailto:motirajpower@gmail.com">
-              <FaEnvelope className="me-1" />motirajpower@gmail.com
-            </Nav.Link>
-          </Nav>
+        <Nav className="me-auto mx-auto gap-3 text-center">
+  <Nav.Link href="/">Home</Nav.Link>
+  <Nav.Link href="/#about">About</Nav.Link>
+  <Nav.Link href="/#products">Our Product</Nav.Link>
+  <Nav.Link href="/#contact">Contact Us</Nav.Link>
+</Nav>
+
+<Nav className="ms-auto d-none d-lg-flex align-items-center gap-3">
+  <Nav.Link href="tel:9050416041">
+    <FaPhone className="me-1" />+91 9050416041
+  </Nav.Link>
+  <Nav.Link href="mailto:motirajpower@gmail.com">
+    <FaEnvelope className="me-1" />motirajpower@gmail.com
+  </Nav.Link>
+</Nav>
+
         </Navbar.Collapse>
       </Container>
     </Navbar>
