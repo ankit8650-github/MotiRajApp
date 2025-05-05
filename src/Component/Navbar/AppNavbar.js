@@ -21,7 +21,7 @@ const AppNavbar = () => {
     >
       <Container className="align-items-center">
         <Navbar.Brand href="/" className="d-flex align-items-center">
-          <img src="/logo.png" alt="Logo" height="60" className="me-2" />
+          <img src="/motilogo1.png" alt="Logo" height="100" className="me-2" />
         </Navbar.Brand>
 
         <Navbar.Toggle aria-controls="main-navbar-nav" />

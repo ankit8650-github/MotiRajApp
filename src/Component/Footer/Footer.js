@@ -10,7 +10,7 @@ const Footer = () => {
         <Row className="text-center text-md-start">
           <Col md={4} className="mb-4">
           <div className="footer-logo ">
-          <img src="logo.png" alt="Motiraj Logo" />
+          <img src="motilogo1.png" alt="Motiraj Logo" />
         </div>
 
             <p className='footer-column'>
@@ -30,12 +30,12 @@ const Footer = () => {
             </ul>
           </Col>
 
-          <Col md={4} className="mb-4 footer-contact">
+          <Col md={4} className="mb-4 footer-contact ">
             <h5 className="fw-bold">Quick Contacts</h5>
-            <p><FaPhone className="me-2" /> (+91) 9050416041</p>
-            <p><FaEnvelope className="me-2" /> motirajpower@gmail.com</p>
+            <p><FaPhone className="me-2 text-primary" /> (+91) 9050416041</p>
+            <p><FaEnvelope className="me-2 text-danger" /> motirajpower@gmail.com</p>
             <p>
-              <FaMapMarkerAlt className="me-2" />
+              <FaMapMarkerAlt className="me-2 text-warning" />
               Motiraj Power Private Limited,<br/> Motiraj power, palwal Road Mandkola, <br />
                Haryana, India ( Pincode : 121103 )
             </p>
