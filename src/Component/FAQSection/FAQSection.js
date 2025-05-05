@@ -42,7 +42,7 @@ const FAQSection = () => {
       <div className="container">
         <div className="row align-items-center gx-5">
           {/* Left Image */}
-          <div className="col-lg-6 mb-4 mb-lg-0">
+          <div className="col-lg-6 mb-4 mb-lg-0 ">
             <img
               src="/assets/faq-girls.jpg"
               alt="FAQ illustration"

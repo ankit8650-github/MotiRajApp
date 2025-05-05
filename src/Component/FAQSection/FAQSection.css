@@ -74,6 +74,8 @@
       width: 100%;
       height: auto;
       margin-bottom: 1.5rem;
+      object-fit: cover;
+      object-position: center center;
     }
   
     .custom-accordion .accordion-button {
