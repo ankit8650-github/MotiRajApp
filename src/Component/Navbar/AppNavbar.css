@@ -1,0 +1,88 @@
+/* Base state - transparent */
+.navbar-background {
+    background-color: #FFF5EA;;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    color: #000;
+    font-family: Georgia, serif;
+    font-size: 1.2rem;
+  }
+  
+  /* Scrolled state - light */
+  .navbar-background.scrolled {
+    background-color: #f8f9fa;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Nav link color */
+  .navbar-background .nav-link {
+    color: #000;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+  }
+  
+  .navbar-background.scrolled .nav-link {
+    color: #212529;
+  }
+  
+  .navbar-background.scrolled .nav-link:hover,
+  .navbar-background.scrolled .nav-link.active {
+    color: #b31217;
+  }
+  
+  /* Brand color change on scroll */
+  .navbar-background.scrolled .navbar-brand span {
+    color: #212529;
+  }
+  
+  /* Hide mobilehide on small screens */
+  @media (max-width: 768px) {
+    .mobilehide {
+      display: none !important;
+    }
+  }
+  
+  /* Mobile Navbar Off-Canvas Animation */
+  @media (max-width: 991px) {
+    .navbar-collapse {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 65vw;
+      height: 100vh;
+      background-color: #FFF5EA;
+      padding: 2rem 1rem;
+      transition: right 0.3s ease-in-out;
+      z-index: 9999;
+      box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+    }
+  
+    .navbar-collapse.show {
+      right: 0;
+    }
+  
+    .navbar-collapse .nav-link {
+      color: #212529;
+      padding: 0.75rem 1rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+  
+    /* Optional: dark background alternative */
+    .navbar-background.scrolled .navbar-collapse {
+      background-color: #fff;
+    }
+
+    /* Toggle button style */
+    .navbar .navbar-toggler {
+        border: none;
+        background-color: rgba(0, 0, 0, 0.05);
+        padding: 0.5rem 0.75rem;
+    }
+    
+    /* Toggle icon - dark lines (for light backgrounds) */
+    .navbar .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='black' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    }
+  
+  }
+  

@@ -1,0 +1,45 @@
+.floating-buttons {
+  position: fixed;
+  bottom: 220px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  z-index: 1000;
+}
+
+.floating-buttons a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.whatsapp-float,
+.call-float {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 26px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-float {
+  background-color: #25d366;
+}
+
+.call-float {
+  background-color: #34b7f1;
+}
+
+.whatsapp-float i,
+.call-float i {
+  color: #fff;
+}
+
+.whatsapp-float:hover,
+.call-float:hover {
+  transform: scale(1.1);
+}

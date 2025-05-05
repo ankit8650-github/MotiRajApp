@@ -1,0 +1,47 @@
+import React, { useState, useEffect } from "react";
+import { Navbar, Nav, Container } from "react-bootstrap";
+import { FaEnvelope, FaPhone } from "react-icons/fa6";
+import "./AppNavbar.css";
+
+const AppNavbar = () => {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 50);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  return (
+    <Navbar expand="lg" variant="light" sticky="top" 
+    className={`navbar-background ${scrolled ? "scrolled" : ""}`}
+    >
+      <Container className="align-items-center">
+        <Navbar.Brand href="/" className="d-flex align-items-center">
+          <img src="/logo.png" alt="Logo" height="60" className="me-2" />
+        </Navbar.Brand>
+
+        <Navbar.Toggle aria-controls="main-navbar-nav" />
+        <Navbar.Collapse id="main-navbar-nav">
+          <Nav className="ms-auto">
+            <Nav.Link href="/">Home</Nav.Link>
+            <Nav.Link href="/about">About</Nav.Link>
+            <Nav.Link href="/services">Our Service</Nav.Link>
+            <Nav.Link href="/contact">Contact Us</Nav.Link>
+            <Nav.Link href="tel:9050416041">
+              <FaPhone className="me-1" />+91 9050416041
+            </Nav.Link>
+            <Nav.Link href="mailto:motirajpower@gmail.com">
+              <FaEnvelope className="me-1" />motirajpower@gmail.com
+            </Nav.Link>
+          </Nav>
+        </Navbar.Collapse>
+      </Container>
+    </Navbar>
+  );
+};
+
+export default AppNavbar;

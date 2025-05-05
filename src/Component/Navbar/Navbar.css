@@ -1,0 +1,103 @@
+/* Navbar Styling */
+.navbar {
+    position: fixed; /* Added */
+    top: 0; /* Added */
+    left: 0; /* Added */
+    width: 100%; /* Added */
+    /* background-color: #f3f3f3 !important; */
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    z-index: 10; /* Added to stay above hero */
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .navbar-brand {
+    position: relative;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0;
+    overflow: visible;
+  }
+  
+  /* Logo Styling */
+  .logo_header {
+    width: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+    position: absolute;
+    display: block;
+  }
+  
+  .navbar-bg {
+    /* background-color: #c19a5b !important; */
+    background-color: #000 !important;
+  }
+  
+  .nav-links .nav-link {
+    /* color: #000 !important; */
+    color: #fff !important;
+    font-size: 1.2rem;
+  }
+  
+  .navlinkinfo {
+    font-size: 1.2rem;
+  }
+  
+  /* Style for nav links */
+  .navbar-nav .nav-link {
+    position: relative;
+    color: white;
+    transition: color 0.3s ease;
+    padding-bottom: 5px;
+  }
+  
+  /* Yellow underline on hover */
+  .navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 0%;
+    background-color: #ffd700; /* Yellow */
+    transition: width 0.3s ease;
+  }
+  
+  /* Expand underline on hover */
+  .navbar-nav .nav-link:hover::after {
+    width: 100%;
+  }
+  
+  /* Optional: Change text color on hover */
+  .navbar-nav .nav-link:hover {
+    color: #ffd700;
+  }
+  
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .navbar-collapse {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100vh;
+      background-color: #4c788a !important;
+      transition: transform 0.3s ease-in-out;
+      transform: translateX(100%);
+      box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2);
+    }
+    .nav-item a nav-link{
+      color: #000;
+    }
+    .navbar-nav {
+      text-align: center;
+    }
+    .navlink-bg{
+      text-align: left;
+    }
+  }
+  
