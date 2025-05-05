@@ -47,7 +47,7 @@
   /* Mobile responsive */
   @media screen and (max-width: 768px) {
     .img-fluid {
-      height: 345px !important;
+      height: 335px !important;
       width: auto;
       object-fit: contain;
     }
