@@ -1,41 +1,42 @@
-import React, { useState} from 'react';
 import './OurServices.css';
 
 const services = [
   {
-    id: 1,
     title: 'Automotive Batteries',
     image: '/assets/Automotive.jpeg',
   },
   {
-    id: 2,
-    title: 'Inverters',
-    image: '/assets/Inverter.jpeg',
+    title: 'Inverters Batteries',
+    image: '/assets/Jumbo.jpeg',
   },
   {
-    id: 3,
+    title: 'Jumbo Tublers Batteries',
+    image: '/assets/Tubler.jpeg',
+  },
+  {
     title: 'E-Rickshaw Batteries',
     image: '/assets/E-rikshaw.jpeg',
   },
   {
-    id: 4,
-    title: 'RO Membrane',
-    image: '/assets/Membrane.jpeg',
+
+    title: 'Inverters',
+    image: '/assets/Inverter.jpeg',
   },
   {
-    id: 5,
     title: 'RO Water Purifier',
     image: '/assets/RO.png',
   },
   {
-    id: 6,
+    title: 'RO Membrane',
+    image: '/assets/Membrane.jpeg',
+  },
+  {
     title: 'Celing Fans',
     image: '/assets/Fan.png',
   },
 ];
 
 const OurServices = () => {
-  const [hoveredIndex, setHoveredIndex] = useState(null);
 
   return (
     <>
@@ -50,16 +51,11 @@ const OurServices = () => {
           <div
             key={service.id}
             className="service-card"
-            onMouseEnter={() => setHoveredIndex(index)}
-            onMouseLeave={() => setHoveredIndex(null)}
           >
             <div
               className="service-image"
               style={{ backgroundImage: `url(${service.image})` }}
             ></div>
-            <div className={`service-number ${hoveredIndex === index ? 'active' : ''}`}>
-              {String(service.id).padStart(2, '0')}
-            </div>
             <div className="service-title">
               {service.title}
             </div>
