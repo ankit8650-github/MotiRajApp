@@ -11,6 +11,7 @@ import WhyChooseUs from './Component/WhyChooseUs/WhyChooseUs';
 import FloatingButtons from './Component/FloatingButtons/FloatingButtons';
 import Footer from './Component/Footer/Footer';
 import ContactUs from './Component/ContactUs/ContactUs';
+import FAQSection from './Component/FAQSection/FAQSection';
 
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
       <ContactUs />
       <OurServices />
       <WhyChooseUs />
+      <FAQSection />
       <FloatingButtons />
       <Footer />
 

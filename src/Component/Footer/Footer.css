@@ -1,7 +1,7 @@
 footer {
   font-family: Georgia, serif;
   font-size: 1.3rem;
-  background-color: #ffffff;
+  background-color: #FFF5EA;;
   color: #000;
   border-top: 1px solid #ccc;
 }
@@ -20,7 +20,7 @@ footer {
 }
 
 .bg-footer {
-  background-color: #FFF5EA;
+  background-color: #fff;
 }
 
 .footer-column {

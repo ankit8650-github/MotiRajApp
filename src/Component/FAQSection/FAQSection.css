@@ -1,0 +1,88 @@
+.faq-section {
+  background-color: #ffeedd; /* dark background */
+  color: #000;
+  }
+  .faq-tag {
+    font-size: 0.9rem;
+    color: #7d8086;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  
+  .faq-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #000;
+    font-family: Georgia, serif;
+  }
+  
+  .faq-image {
+    border-radius: 20px;
+  }
+  
+  /* Accordion customization */
+  .custom-accordion .accordion-item {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #000;
+  }
+  
+  .custom-accordion .accordion-header {
+    background-color: transparent;
+  }
+  
+  .custom-accordion .accordion-button {
+    background-color: transparent;
+    color: #000;
+    font-weight: 600;
+    box-shadow: none;
+    padding-left: 0;
+  }
+  
+  .custom-accordion .accordion-button::after {
+    filter: invert(1);
+  }
+  
+  .custom-accordion .accordion-button:not(.collapsed) {
+    background-color: transparent;
+    color: #000;
+  }
+  
+  .custom-accordion .accordion-body {
+    background-color: transparent;
+    color: #000;
+    padding-left: 0;
+    padding-bottom: 1rem;
+  }
+  @media (max-width: 768px) {
+    .faq-section {
+      padding: 2rem 1rem;
+    }
+  
+    .faq-title {
+      font-size: 1.5rem;
+      text-align: center;
+    }
+  
+    .faq-tag {
+      text-align: center;
+      display: block;
+      margin-bottom: 1rem;
+    }
+  
+    .faq-image {
+      width: 100%;
+      height: auto;
+      margin-bottom: 1.5rem;
+    }
+  
+    .custom-accordion .accordion-button {
+      font-size: 1rem;
+      padding: 1rem 0;
+    }
+  
+    .custom-accordion .accordion-body {
+      font-size: 0.9rem;
+    }
+  }
+  
