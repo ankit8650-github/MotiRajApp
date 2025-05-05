@@ -9,8 +9,9 @@ import AboutUs from './Component/AboutUs/AboutUs';
 import OurServices from './Component/Services/OurServices';
 import WhyChooseUs from './Component/WhyChooseUs/WhyChooseUs';
 import FloatingButtons from './Component/FloatingButtons/FloatingButtons';
-import Footer from './Component/Footer/Footer';
+// import Footer from './Component/Footer/Footer';
 import FAQSection from './Component/FAQSection/FAQSection';
+import FooterNew from './Component/Footer/FooterNew';
 
 
 function App() {
@@ -23,7 +24,7 @@ function App() {
       <WhyChooseUs />
       <FAQSection />
       <FloatingButtons />
-      <Footer />
+      <FooterNew />
 
     </div>
   );
