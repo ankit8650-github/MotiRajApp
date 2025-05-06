@@ -33,6 +33,7 @@ const FooterNew = () => {
           <Col md={4} className="mb-4 footer-contact ">
             <h5 className="fw-bold">Quick Contacts</h5>
             <p><FaPhone className="me-2 text-primary" /> (+91) 9050416041</p>
+            <p><FaPhone className="me-2 text-primary" /> 1800-180-0111</p>
             <p><FaEnvelope className="me-2 text-danger" /> motirajpower@gmail.com</p>
             <p>
               <FaMapMarkerAlt className="me-2 text-warning" />

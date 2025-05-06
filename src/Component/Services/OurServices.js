@@ -13,18 +13,18 @@ const services = [
     title: 'Jumbo Tubler Inverter Battery',
     image: '/assets/Jumbo.jpeg',
   },
-
   {
-    title: 'Celing Fans',
-    image: '/assets/Fan.png',
+    title: 'RO Membrane',
+    image: '/assets/Membrane.jpeg',
   },
+
   {
     title: 'RO Water Purifier',
     image: '/assets/RO.png',
   },
   {
-    title: 'RO Membrane',
-    image: '/assets/Membrane.jpeg',
+    title: 'Celing Fans',
+    image: '/assets/Fan.png',
   },
 
 ];
