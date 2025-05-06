@@ -5,14 +5,18 @@ const services = [
     title: 'Tall Tubler Inverter Battery',
     image: '/assets/Automotive.jpeg',
   },
+    {
+    title: 'HOME UPS',
+    image: '/assets/Inverter.jpeg',
+  },
   {
     title: 'Jumbo Tubler Inverter Battery',
     image: '/assets/Jumbo.jpeg',
   },
-  {
 
-    title: 'HOME UPS',
-    image: '/assets/Inverter.jpeg',
+  {
+    title: 'Celing Fans',
+    image: '/assets/Fan.png',
   },
   {
     title: 'RO Water Purifier',
@@ -22,10 +26,7 @@ const services = [
     title: 'RO Membrane',
     image: '/assets/Membrane.jpeg',
   },
-  {
-    title: 'Celing Fans',
-    image: '/assets/Fan.png',
-  },
+
 ];
 
 const OurServices = () => {
