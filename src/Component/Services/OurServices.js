@@ -2,24 +2,16 @@ import './OurServices.css';
 
 const services = [
   {
-    title: 'Automotive Batteries',
+    title: 'Tall Tubler Inverter Battery',
     image: '/assets/Automotive.jpeg',
   },
   {
-    title: 'Inverters Batteries',
+    title: 'Jumbo Tubler Inverter Battery',
     image: '/assets/Jumbo.jpeg',
   },
   {
-    title: 'Jumbo Tublers Batteries',
-    image: '/assets/Tubler.jpeg',
-  },
-  {
-    title: 'E-Rickshaw Batteries',
-    image: '/assets/E-rikshaw.jpeg',
-  },
-  {
 
-    title: 'Inverters',
+    title: 'HOME UPS',
     image: '/assets/Inverter.jpeg',
   },
   {
