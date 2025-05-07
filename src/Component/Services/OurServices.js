@@ -3,28 +3,28 @@ import './OurServices.css';
 const services = [
   {
     title: 'Tall Tubler Inverter Battery',
-    image: '/assets/Automotive.jpeg',
+    image: '/assets/Automotive.webp',
   },
     {
     title: 'HOME UPS',
-    image: '/assets/UPS.png',
+    image: '/assets/UPS.webp',
   },
   {
     title: 'Jumbo Tubler Inverter Battery',
-    image: '/assets/Jumbo.jpeg',
+    image: '/assets/Jumbo.webp',
   },
   {
     title: 'RO Membrane',
-    image: '/assets/Membrane.jpeg',
+    image: '/assets/Membrane.webp',
   },
 
   {
     title: 'RO Water Purifier',
-    image: '/assets/MotiRO.png',
+    image: '/assets/MotiRO.webp',
   },
   {
     title: 'Celing Fans',
-    image: '/assets/Motifan.png',
+    image: '/assets/Motifan.webp',
   },
 
 ];
