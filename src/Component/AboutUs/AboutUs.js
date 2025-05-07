@@ -32,7 +32,7 @@ const AboutUs = () => {
           {/* Right Image */}
           <div className="col-lg-6 col-md order-1 order-lg-2">
 
-            <img src="/assets/motirajabout.jpeg" alt="Motiraj Power" className="img-fluid rounded shadow"
+            <img src="/assets/Motiabout.png" alt="Motiraj Power" className="img-fluid rounded shadow"
             />
           </div>
         </div>
