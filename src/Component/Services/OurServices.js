@@ -20,11 +20,11 @@ const services = [
 
   {
     title: 'RO Water Purifier',
-    image: '/assets/RO.png',
+    image: '/assets/MotiRO.png',
   },
   {
     title: 'Celing Fans',
-    image: '/assets/Fan.png',
+    image: '/assets/Motifan.png',
   },
 
 ];
