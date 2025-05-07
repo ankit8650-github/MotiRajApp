@@ -3,8 +3,8 @@ import './OurServices.css';
 const services = [
   {
     id: 0,
-    title: 'Tall Tubler Inverter Battery',
-    image: '/assets/Automotive.webp',
+    title: 'Tall Tubular Inverter Battery',
+    image: '/assets/Tubler.webp',
   },
     {
       id: 1,
@@ -13,8 +13,8 @@ const services = [
   },
   {
     id: 2,
-    title: 'Jumbo Tubler Inverter Battery',
-    image: '/assets/Jumbo.webp',
+    title: 'Jumbo Tubular Inverter Battery',
+    image: '/assets/Automotive.webp',
   },
   {
     id: 3,
