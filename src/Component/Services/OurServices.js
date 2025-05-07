@@ -2,27 +2,33 @@ import './OurServices.css';
 
 const services = [
   {
+    id: 0,
     title: 'Tall Tubler Inverter Battery',
     image: '/assets/Automotive.webp',
   },
     {
+      id: 1,
     title: 'HOME UPS',
     image: '/assets/UPS.webp',
   },
   {
+    id: 2,
     title: 'Jumbo Tubler Inverter Battery',
     image: '/assets/Jumbo.webp',
   },
   {
+    id: 3,
     title: 'RO Membrane',
     image: '/assets/Membrane.webp',
   },
 
   {
+    id: 4,
     title: 'RO Water Purifier',
     image: '/assets/MotiRO.webp',
   },
   {
+    id: 5,
     title: 'Celing Fans',
     image: '/assets/Motifan.webp',
   },

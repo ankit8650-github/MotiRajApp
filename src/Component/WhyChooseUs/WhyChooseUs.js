@@ -39,7 +39,7 @@ const WhyChooseUs = () => {
         {features.map((feature, index) => (
           <div className="col-md-6 col-lg-3" key={index}>
             <div className="card h-100 shadow text-center p-3 custom-card">
-            <div className="icon-wrapper">
+            <div className="icon-wrapper d-flex justify-content-center">
               <img src={feature.icon} alt={feature.title} className="card-icon" />
             </div>
               <div className="card-body">
