@@ -38,8 +38,8 @@ const faqs = [
 
 const FAQSection = () => {
   return (
-    <section className="faq-section text-dark py-5" id="faqs">
-      <div className="container">
+    <section className="faq-section text-dark py-5" id="contact">
+      <div className="container" >
         <div className="row align-items-start gx-5">
           {/* Left Contact Form */}
           <div className="col-lg-6 mb-4 mb-lg-0 contactwidth" >
@@ -64,7 +64,7 @@ const FAQSection = () => {
           </div>
 
           {/* Right FAQ */}
-          <div className="col-lg-6">
+          <div className="col-lg-6"  id="faqs">
             <p className="faq-tag mb-2">QUESTIONS</p>
             <h2 className="faq-title mb-4">Frequently asked questions</h2>
             <Accordion defaultActiveKey="0" flush className="custom-accordion">
