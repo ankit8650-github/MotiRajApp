@@ -35,7 +35,7 @@ const AppNavbar = () => {
 
       <Nav className="ms-auto d-none d-lg-flex align-items-center gap-3">
         <Nav.Link href="tel:18001800111">
-          <FaPhone className="me-1" />+91 1800-180-0111
+          <FaPhone className="me-1" />1800-180-0111
         </Nav.Link>
         <Nav.Link href="mailto:motirajpower@gmail.com">
           <FaEnvelope className="me-1" />motirajpower@gmail.com
