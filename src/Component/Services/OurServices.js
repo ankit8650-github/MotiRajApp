@@ -7,7 +7,7 @@ const services = [
   },
     {
     title: 'HOME UPS',
-    image: '/assets/Ups.png',
+    image: '/assets/UPS.png',
   },
   {
     title: 'Jumbo Tubler Inverter Battery',
