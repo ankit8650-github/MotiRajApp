@@ -14,7 +14,7 @@ const services = [
   {
     id: 2,
     title: 'Jumbo Tubular Inverter Battery',
-    image: '/assets/Automotive.webp',
+    image: '/assets/Jumbo.webp',
   },
   {
     id: 3,
